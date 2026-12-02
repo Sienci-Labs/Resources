@@ -15,6 +15,10 @@ featured_image:
 
 ![](/_images/_am/_assembly/am_assembly_mk2wiringandspindleheader-850x594.jpg)
 
+**Step 7 video — Wiring and Spindle Installation**
+
+https://www.youtube.com/watch?v=hjpcOtDmXys
+
 <a id="controller-mounting"></a>
 
 ### Controller Mounting

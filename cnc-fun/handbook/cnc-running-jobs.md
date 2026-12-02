@@ -61,11 +61,15 @@ Design and CAM software are all used to create the final file for your project. 
 
 A design is needed to create the toolpath. You can use a pre-made design or create one yourself. CAD software like Fusion 360 & SketchUp are useful for creating 3D files with complex shapes. Graphic programs like Adobe Illustrator or Inkscape are perfect to create files for signs and simple 2.5D carvings. Some programs like Vectric's VCarve Pro & Aspire or Carveco combine CAD and CAM functionalities together.
 
+Using Fusion? Start by [sketching your design in 2D](https://youtu.be/lvtwFHUbKKM) or [importing an existing shape](https://youtu.be/T18l-f4aips).
+
 #### CAM Software
 
 We’ll now switch to the CAM software. Remember those material dimensions you took earlier, you’ll now input them into your new file. Choose the X and Y location of the zero point in the software. The Z location will either be at the top or at the bottom of the material. The starting or zero point is where the machine will reference from. In the example below, you can see the zero starts at the same location in the software and on the material. This zero point will remain the same for the entire job. You will need to adjust your z axis zero if you change bits.
 
 ![](/_images/_cnc-fun/_handbook/_runjobs/cnc_ha_runjobs_starting-position-triptych.jpg){.aligncenter .size-medium}
+
+In Fusion, follow [Set up a job in the Manufacture workspace](https://youtu.be/T0L02qxugNY) for this step.
 
 Import your design file into the CAM software. You’ll now choose the CNC toolpath. The shape and type of bit will determine the final look of your piece. In the image below, you can see different types of toolpaths available, and all of the things you can do with them, like save, export, recalculate, preview and more!
 
@@ -82,6 +86,8 @@ CNC bits come in a variety of shapes and sizes. You don’t need a specialty bit
 Select the vector lines you want to machine then select the CNC bit. Change any parameters such as feed and speeds for your machine and material. Information on feeds and speeds can be found [HERE](https://resources.sienci.com/view/cnc-feeds-speeds/). The CAM software will calculate the toolpath. In the example below, the design is in orange, and the toolpaths are blue. Once you are happy with the design, export the g-code.
 
 ![](/_images/_cnc-fun/_handbook/_runjobs/cnc_ha_runjobs_toolpath-example.jpg){.aligncenter .size-medium}
+
+For a Fusion example, follow the [pocket toolpath tutorial](https://youtu.be/4HS6Zp_sg_8) to clear an area or the [contour toolpath tutorial](https://youtu.be/Hcx2b29QN7A) to cut along an outline.
 
 #### Exporting the File
 

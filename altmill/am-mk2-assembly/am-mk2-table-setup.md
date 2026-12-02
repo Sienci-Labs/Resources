@@ -26,6 +26,10 @@ Before we begin:
 
 ![](/_images/_am/_assembly/am_assembly_table-setup-altmill-linear-guide-blocks.jpg)
 
+**Step 2 video — Table Setup**
+
+https://www.youtube.com/watch?v=HmBHkXKTTJE
+
 Place the left and right Y-axis rails on the floor parallel to the other, so the ball screws face away from each other, outwards.
 
 Note the orientation of the machine’s front and rear when laying the Y-axis rails on the ground. The end with the 4-screw bearing block, is considered the **rear**, and the end with the smaller 2-screw bearing block, is considered the **front**.

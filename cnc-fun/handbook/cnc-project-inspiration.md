@@ -33,7 +33,7 @@ If you'd like some inspiration, we spent some time putting together a categorize
 - Clamping system
 - Wood & wire inlays
 - Automated CNC joinery
-- Bow ties & inlays
+- Bow ties & inlays — [follow the Fusion inlay project tutorial](https://youtu.be/ihiC6PpnPM8)
 - Stencils
 - Engrave existing objects
 

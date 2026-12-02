@@ -84,6 +84,8 @@ To help out, here are the most popular CAM programs and their LongMill/AltMill-c
 - **Output M6** set as **"No"** (unless you plan to set up tool changing)
 - **Output Tool Number** set as **"No"** (unless you plan to set up tool changing)
 
+Once you’ve checked these settings, follow [How to Create G-code in Fusion](https://youtu.be/0q2KelfblEM) to export your toolpaths.
+
 ### ATC Post-Processors
 
 [See this page](https://resources.sienci.com/view/atc-before-you-begin/#software-upgrade) for the ATC-compatible post-processors for Vectric and Carveco.

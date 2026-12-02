@@ -20,6 +20,10 @@ If the linear guide blocks arrive unwrapped, secure them with painter’s tape s
 
 > **Drag chains are stored inside the rails. Please check there.**
 
+**Step 1 video — Unboxing and Parts List**
+
+https://www.youtube.com/watch?v=kSGdal2X18Y
+
 ### AltMill MK2 Kit Parts List
 
 #### X-Axis Rail Box
@@ -31,7 +35,7 @@ If the linear guide blocks arrive unwrapped, secure them with painter’s tape s
 - 1x 80mm Spindle Mount
 
 
-![](/_images/_am/_assembly/am_mk2_assembly_unboxing-x-axis-fixed2.jpg){.aligncenter .size-medium}
+![](/_images/_am/_assembly/am_mk2_assembly_unboxing-x-axis-fixed.jpg){.aligncenter .size-medium}
 
 #### Y-Axis Rail Box
 

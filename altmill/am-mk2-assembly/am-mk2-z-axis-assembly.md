@@ -21,6 +21,10 @@ featured_image:
 
 <!-- Q-ATC-01: Confirm the ATC branch and return sequence for new builds. Do not finalize this handoff until shared Z-axis, motor and sensor tasks are accounted for. -->
 
+**Step 4 video — Z-Axis Assembly**
+
+https://www.youtube.com/watch?v=xi5u7Ao59zM
+
 Orient the spindle mount on the Z-gantry plate of the Z-axis assembly such that the two bolts pre-installed into the spindle mount, for the purpose of clamping the spindle, are on the right side of the spindle mount.
 
 Insert the M6 shoulder screws into the two (2) upper holes of the spindle mount and fasten them into the counterbored holes of the Z-axis gantry plate. Tighten the shoulder screw on the right side of the spindle mount first. Insert the M6-25mm button head screws through the two (2) bottom holes of the spindle mount and tighten into the Z-axis gantry plate.

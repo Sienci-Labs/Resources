@@ -330,9 +330,23 @@ Onshape is a powerful, cloud-based 3D modelling software suitable for both begin
 
 Fusion 360 is one of the most popular 3D modelling and CAM combination programs used by hobbyists. It has powerful, industry-level features with the most complete CAM package for 2D and 3D cutting operations. It's free for makers and hobbyists (with some restrictions) and they offer great <a href="http://au.autodesk.com/au-online/classes-on-demand/search?full-text=&amp;productName=Fusion+360&amp;language=&amp;year=2015" target="_blank" rel="noreferrer noopener">training resources</a> as well as a <a href="https://www.YouTube.com/watch?v=Qmx5DUvvmxI&amp;list=PLmA_xUT-8UlK9rndthGGHsjjnZtPO8XRV" target="_blank" rel="noreferrer noopener">full playlist</a> which teaches every step in learning how to use the CAM part of Fusion. Fusion 360 is a great option if you're wanting to take the deep dive on CNC programming.<br>
 
-New to Fusion? Start with Autodesk’s [Introduction to Fusion](https://www.autodesk.com/learn/ondemand/curated/introduction-to-fusion).
+### Fusion Basics for CNC Beginners
 
-<!-- Add the Sienci Labs Autodesk Fusion Basics for CNC Beginners series here once published. -->
+<p>Follow this Sienci Labs series from your first sketch to an inlay project, or jump to the step you’re working on.</p>
+
+<ol>
+  <li><a href="https://youtu.be/RpPNIvY4KnQ">Get familiar with the Fusion interface</a></li>
+  <li><a href="https://youtu.be/lvtwFHUbKKM">Create a 2D sketch</a></li>
+  <li><a href="https://youtu.be/k8tI_1hioMQ">Create 3D shapes</a></li>
+  <li><a href="https://youtu.be/T18l-f4aips">Import shapes into Fusion</a></li>
+  <li><a href="https://youtu.be/T0L02qxugNY">Set up a job in the Manufacture workspace</a></li>
+  <li><a href="https://youtu.be/4HS6Zp_sg_8">Create a pocket toolpath</a></li>
+  <li><a href="https://youtu.be/Hcx2b29QN7A">Create a contour toolpath</a></li>
+  <li><a href="https://youtu.be/0q2KelfblEM">Export G-code</a></li>
+  <li><a href="https://youtu.be/ihiC6PpnPM8">Follow the inlay project tutorial</a></li>
+</ol>
+
+For more practice with the interface, see Autodesk’s [Introduction to Fusion](https://www.autodesk.com/learn/ondemand/curated/introduction-to-fusion).
 
 ![](/_images/_cnc-fun/_software/cnc_so_choosingsoft_fusion360.jpg){.aligncenter .size-medium}
 

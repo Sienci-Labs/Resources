@@ -23,6 +23,10 @@ On newer kits, the three motor couplers are pre-installed and arrive with spacer
 
 <!-- Q-MOTOR-01: Confirm whether the supplied motor-coupler spacers stay in place or are removed, and at which step. Add that instruction before Motor Installation; do not infer spacer handling from the older-kit instructions. -->
 
+**Step 5 video — Motor Installation**
+
+https://www.youtube.com/watch?v=WqA0EUmbtSE
+
 [su_spoiler title="<strong>Older kits: Motor Coupler Installation</strong>" open="no" style="fancy" icon="chevron" anchor_in_url="no"]
 
 <a id="motor-coupler-installation"></a>
