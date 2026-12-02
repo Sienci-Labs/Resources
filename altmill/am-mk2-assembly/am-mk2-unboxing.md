@@ -35,7 +35,7 @@ https://www.youtube.com/watch?v=kSGdal2X18Y
 - 1x 80mm Spindle Mount
 
 
-![](/_images/_am/_assembly/am_mk2_assembly_unboxing-x-axis-fixed.jpg){.aligncenter .size-medium}
+![](/_images/_am/_assembly/am_mk2_assembly_unboxing-x-axis-fixed3.jpg){.aligncenter .size-medium}
 
 #### Y-Axis Rail Box
 
