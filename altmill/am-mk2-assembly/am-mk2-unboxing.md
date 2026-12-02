@@ -31,7 +31,7 @@ If the linear guide blocks arrive unwrapped, secure them with painter’s tape s
 - 1x 80mm Spindle Mount
 
 
-![](/_images/_am/_assembly/am_mk2_assembly_unboxing-x-axis-fixed.jpg){.aligncenter .size-medium}
+![](/_images/_am/_assembly/am_mk2_assembly_unboxing-x-axis-fixed2.jpg){.aligncenter .size-medium}
 
 #### Y-Axis Rail Box
 
