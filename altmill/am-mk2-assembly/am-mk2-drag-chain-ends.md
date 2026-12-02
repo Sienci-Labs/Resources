@@ -19,6 +19,10 @@ Drag chains and drag chain ends are packed inside the X-rail. Ensure to remove t
 
 ![](/_images/_am/_assembly/am_assembly_drag-chain-end-mounting.jpg){.aligncenter .size-wide}
 
+**Step 6 video — Drag Chain Ends**
+
+https://www.youtube.com/watch?v=dr_0vsyEU6s
+
 Remove the four (4) drag chain end links from the drag chains.
 
 ![](/_images/_am/_assembly/am_assembly_drag-chain-end-removal.jpg)

@@ -15,6 +15,10 @@ featured_image:
 
 ![](/_images/_am/_assembly/am_assembly_mk2gantryheader-850x594.jpg)
 
+**Step 3 video — Gantry Installation**
+
+https://www.youtube.com/watch?v=bzHlXHxmkVk
+
 <a id="y-gantry-plate-installation"></a>
 
 ![](/_images/_am/_assembly/am_assembly_y-gantry-installation-parts-list-e1763995014333.jpg){.aligncenter .size-wide}

@@ -33,18 +33,14 @@ Before you dive into the assembly of your machine, we have a few recommendations
 
 ### Videos
 
-If you prefer video, you can watch the following videos.
+Watch Before You Assemble for an overview of what to check before building your AltMill.
 
 <p style="color: red;"><strong>Updates to our instructions are reflected in the written guides. If something does not match your machine or is not working after following a video, check the assembly articles for the latest instructions.</strong></p>
 
-Ben's MK2 assembly video covers the steps described in the following articles:
+https://www.youtube.com/watch?v=TVMkQqJTEfI
 
-Unboxing, Table Setup, Gantry, Z-axis Assembly, Motors, Drag Chain Ends, Wiring and Spindle, and Controller Setup.
+Each guide from [Unboxing](https://resources.sienci.com/view/am-mk2-unboxing/) through [Wiring and Spindle](https://resources.sienci.com/view/am-mk2-wiring-and-spindle/) includes a video for that step. Then continue with [Controller Setup](https://resources.sienci.com/view/am-mk2-controller-setup/).
 
-https://www.youtube.com/watch?v=lhTszX_Zf9I
-
-Daniel's video covers the remaining AltMill setup processes described in the following articles:
-
-First Movements, Spindle Kit Setup, and Wasteboard.
+After assembly, Daniel’s setup video covers First Movements, Spindle Kit Setup, and Wasteboard.
 
 https://www.youtube.com/watch?v=w9mRrniH6S8
