@@ -22,7 +22,7 @@ Your vacuum table uses two sheets of MDF. The **vacuum grid board** (plenum) is 
 
 Lay the four pipe pieces on your bench and match their shapes to the picture.
 
-![BACK PIPE ASSEMBLY above the FRONT PIPE ASSEMBLY on the right, with the two connecting pipes, gate valve assembly, inlet flange and inlet flange tool](/_images/_addons/addons_am/vactable/addons_vactable-plumbing-parts-needed.jpg){.aligncenter .size-wide}
+![BACK PIPE ASSEMBLY above the FRONT PIPE ASSEMBLY on the right, with the two connecting pipes, gate valve assembly, inlet flange and inlet flange tool](/_images/_addons/addons_am/vactable/addons_vactable-plumbing-parts-needed.jpg){.aligncenter .size-medium .wid}
 
 - **FRONT PIPE ASSEMBLY** and **BACK PIPE ASSEMBLY** are the two pipes on the right. Each has two openings that face up and connect to the vacuum grid board. The BACK PIPE ASSEMBLY is at the top of the picture.
 - **Connecting pipes.** The straight connecting pipe joins the BACK PIPE ASSEMBLY to the gate valve. The T-branch connecting pipe joins the FRONT PIPE ASSEMBLY to the gate valve. Its branch points down toward the pump.
@@ -109,7 +109,7 @@ Keep the pump unplugged while you assemble the pipes and filter. Before connecti
 
 1. Fit a rubber gasket around the opening on **each side** of the gate valve body.
 
-    ![Gate valve with its gate valve flanges, valve mounting bracket, M5X14 BOLT and M5 T-Nut 30/30 EXT mounting hardware](/_images/_addons/addons_am/vactable/addons_vactable-gate-valve-parts-needed.jpg){.aligncenter .size-wide}
+    ![Gate valve with its gate valve flanges, valve mounting bracket, M5X14 BOLT and M5 T-Nut 30/30 EXT mounting hardware](/_images/_addons/addons_am/vactable/addons_vactable-gate-valve-parts-needed.jpg){.aligncenter .size-medium .wid}
 
 2. Place a **gate valve flange** against each gasket with the round pipe connection facing out. Slip the **valve mounting bracket** over one round connection and line up the four corner holes. For a left-side installation, turn the bracket 180° so the handle will face out.
 
@@ -175,7 +175,7 @@ The gate valve sits between the FRONT PIPE ASSEMBLY and BACK PIPE ASSEMBLY, with
 
 2. Find the **pump filter**, **filter union**, **reducer**, **2″ flex hose** and two **2″ hose clamps**.
 
-    ![Hurricane vacuum pump, pump filter, filter union, reducer, 2″ flex hose and two 2″ hose clamps](/_images/_addons/addons_am/vactable/addons_vactable-pump-and-filter-parts-needed.jpg){.aligncenter .size-wide}
+    ![Hurricane vacuum pump, pump filter, filter union, reducer, 2″ flex hose and two 2″ hose clamps](/_images/_addons/addons_am/vactable/addons_vactable-pump-and-filter-parts-needed.jpg){.aligncenter .size-medium .wid}
 
 3. Remove the shipping cap from the pump inlet if fitted. Attach the filter union to the inlet and connect the filter to the union. Turn the filter so its remaining opening faces up toward the branch under the table.
 

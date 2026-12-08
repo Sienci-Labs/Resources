@@ -17,7 +17,7 @@ featured_image:
 
 For video instructions on how to mount and set up your tool length sensor (TLS), see the video below.
 
-https://www.youtube.com/watch?v=fswJHOhdZgE
+https://youtu.be/_dPwPAX6fyg
 
 ## 3rd Party Compatibility
 
