@@ -19,7 +19,7 @@ Switching to the Closed Loop Stepper Motors (CLSM) from the open loop motors is 
 
 ## Unboxing
 
-Your upgrade kit will include a new SLB-LITE, 4 closed loop motors, 4 inductive sensors, a new 48 volt power supply and more! Check out the list below and [contact our team](https://sienci.com/contact-us/) if any parts are missing.
+Your upgrade kit will include a new SLB-LITE, 4 closed loop motors, 4 inductive sensors, a new 24 volt power supply and more! Check out the list below and [contact our team](https://sienci.com/contact-us/) if any parts are missing.
 
 ![](/_images/_lmmk2/_add-ons/_clsm-upgrade/lmk2_clsm_upgrade-allparts-v2.jpg){.aligncenter .size-medium}
 
