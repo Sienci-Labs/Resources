@@ -40,7 +40,7 @@ Check the parts in your **Sienci Labs plumbing kit** against the lists below. If
 - 4x M5 × 40 mm socket head cap screws
 - 4x M5 nylon locknuts
 
-![Front connector (T-branch) and rear connector (straight) on the left. Rear assembly above the front assembly on the right. Gate valve assembly, inlet flanges, inlet flange tool and ratchet also shown.](/_images/_addons/addons_am/vactable/addons_vactable-plumbing-parts-needed.jpg){.aligncenter .size-wide}
+![Front connector (T-branch) and rear connector (straight) on the left. Rear assembly above the front assembly on the right. Gate valve assembly, inlet flanges, inlet flange tool and ratchet also shown.](/_images/_addons/addons_am/vactable/addons_vactable-plumbing-overview.jpg){.aligncenter .size-wide .wid}
 
 The picture shows the gate valve assembled. You’ll need your own ⅜″-drive ratchet for the inlet flange tool.
 
@@ -63,7 +63,7 @@ The wood screws, button head screws and T-nuts each come in their own labelled b
 - 1x Filter union (straight fitting)
 - 1x Reducer (stepped fitting)
 
-![Pump connection parts from Sienci Labs. From left to right, 2″ flex hose, two 2″ hose clamps, filter union and reducer.](/_images/_addons/addons_am/vactable/addons_vactable-unboxing-pump-connections.jpg){.aligncenter .size-wide}
+![Pump connection parts from Sienci Labs. From left to right, 2″ flex hose, two 2″ hose clamps, filter union and reducer.](/_images/_addons/addons_am/vactable/addons_vactable-unboxing-pump-connections.jpg){.aligncenter .size-wide .wid}
 
 **Box 2 — Vacuum pump and filter from Black Box (full kit only)**
 
@@ -72,7 +72,7 @@ The wood screws, button head screws and T-nuts each come in their own labelled b
 
 Have someone help you lift the pump out of the box.
 
-![Black Box Hurricane vacuum pump on the left and the pump filter on the right.](/_images/_addons/addons_am/vactable/addons_vactable-unboxing-pump-and-filter.jpg){.aligncenter .size-wide}
+![Black Box Hurricane vacuum pump on the left and the pump filter on the right.](/_images/_addons/addons_am/vactable/addons_vactable-unboxing-pump-and-filter.jpg){.aligncenter .size-wide .wid}
 
 ## Tools and materials
 
@@ -145,7 +145,7 @@ Keep the pump unplugged while you assemble the pipes and filter. Before connecti
 
 ## 3. Assemble the gate valve
 
-![Front connector (T-branch) and rear connector (straight) on the left. Rear assembly above the front assembly on the right. Gate valve assembly, inlet flanges, inlet flange tool and ratchet also shown.](/_images/_addons/addons_am/vactable/addons_vactable-plumbing-parts-needed.jpg){.aligncenter .size-wide}
+![Front connector (T-branch) and rear connector (straight) on the left. Rear assembly above the front assembly on the right. Gate valve assembly, inlet flanges, inlet flange tool and ratchet also shown.](/_images/_addons/addons_am/vactable/addons_vactable-plumbing-overview.jpg){.aligncenter .size-wide .wid}
 
 Lay out the front and rear assemblies, their connectors, the gate valve parts, the inlet flanges and the flange tool on the table as shown. Put the straight rear connector beside the rear assembly and the T-shaped front connector beside the front assembly.
 
@@ -153,7 +153,7 @@ The pipe joints are a **dry fit**. Push each pipe fully into its fitting by hand
 
 1. Fit a rubber gasket around the opening on **each side** of the gate valve body.
 
-    ![Gate valve parts with the four M5 valve screws and locknuts, two M6 button head screws and two M6 twist-in T-nuts](/_images/_addons/addons_am/vactable/addons_vactable-gate-valve-parts-needed-m6.jpg){.aligncenter .size-wide}
+    ![Gate valve parts with the four M5 valve screws and locknuts, two M6 button head screws and two M6 twist-in T-nuts](/_images/_addons/addons_am/vactable/addons_vactable-gate-valve-parts-needed-m6.jpg){.aligncenter .size-wide .wid}
 
 2. Place a **gate valve flange** against each gasket with the round pipe connection facing out. Slip the **valve mounting bracket** over one round connection and line up the four corner holes. For a left-side pump, rotate the bracket 180° as described in the [left-side pump instructions](#left-side-pump-installation).
 
@@ -211,7 +211,7 @@ The gate valve sits between the front assembly and rear assembly. The steps belo
 
 2. Find the **pump filter**, **filter union**, **reducer**, **2″ flex hose** and two **2″ hose clamps**.
 
-    ![Hurricane vacuum pump, pump filter, filter union, reducer, 2″ flex hose and two 2″ hose clamps](/_images/_addons/addons_am/vactable/addons_vactable-pump-and-filter-parts-needed.jpg){.aligncenter .size-wide}
+    ![Hurricane vacuum pump, pump filter, filter union, reducer, 2″ flex hose and two 2″ hose clamps](/_images/_addons/addons_am/vactable/addons_vactable-pump-and-filter-parts-needed.jpg){.aligncenter .size-wide .wid}
 
 3. Remove the shipping cap from the pump inlet if fitted. Attach the filter union to the inlet and connect the filter to the union. Turn the filter so its remaining opening faces up toward the branch under the table.
 
