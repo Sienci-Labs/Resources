@@ -46,7 +46,9 @@ Look along the edges before cutting. A warped corner, a raised knot or a chip tr
 | **Each piece after the cut** | Aim for at least **144 square inches** of contact with the wasteboard, roughly **12″ × 12″**. Width and shape matter too. |
 | **A small or narrow cutout** | For pieces smaller than **16″ × 16″**, or narrower than **12″** in either direction, plan to leave a thin layer for the final pass. |
 
-Shape matters even when two pieces cover the same area. A 6″ × 24″ strip and a 12″ × 12″ square each cover 144 square inches. The long strip can shift more easily when the bit pushes across its narrow width. Lay out narrow pieces away from the outer edge of the table, where a cut can let air in along the edge. For solid wood, run the grain along the length of the part where your design allows. This exposes less end grain for air to leak through.
+Shape matters even when two pieces cover the same area. A 6″ × 24″ strip and a 12″ × 12″ square each cover 144 square inches. The long strip can shift more easily when the bit pushes across its narrow width. Lay out narrow pieces away from the outer edge of the table, where a cut can let air in along the edge.
+
+Think of **solid wood grain as a bundle of tiny straws** running along the board. A cut across the grain exposes the ends of those straws. Depending on the species, air can travel through those openings and weaken the vacuum hold. When your design allows, lay out a long, narrow part with the grain running along its length. That leaves the exposed end grain on its two short ends.
 
 > **PHOTO PLACEHOLDER 3 — Starting sheet and two equal-area pieces**
 > On the bench, lay a 12″ × 12″ square and a 6″ × 24″ strip side by side on a contrasting 24″ × 24″ sheet. Shoot straight down. Keep all four corners of the starting sheet and the scale on Jay’s tape measure in frame. Both pieces cover 144 square inches.
@@ -57,7 +59,7 @@ Shape matters even when two pieces cover the same area. A 6″ × 24″ strip an
 
 Leave a paper-thin layer of material at the bottom of the outline. CNC users call this an **onion skin**. It keeps the piece joined to the sheet and limits the air that leaks through the cut.
 
-For example, in **¾″ material**, set up the outline cut to leave **0.010″** at the bottom. On the final pass, follow the same outline at a slower feed rate to cut that last layer. If the freed piece is still too small or narrow to hold reliably, leave tabs or use another way to secure it.
+Plan the onion skin in your **CAD/CAM software** when you create the toolpaths. For example, if your stock measures **0.750″** thick, set the first profile to **0.740″** deep. That leaves a **0.010″** skin. Program a slower finishing pass along the same outline to cut the last layer, then export both toolpaths and run them in **gSender**. If the freed piece is still too small or narrow to hold reliably, leave tabs or use another way to secure it.
 
 > **PHOTO PLACEHOLDER 4 — What an onion skin looks like**
 > Prepare two ¾″ offcuts with the same outline. On one, leave the example 0.010″ skin. On the other, finish the cut. On the bench, expose a cross-section through each groove and photograph the edges together with light from behind. Focus on the thin bridge at the bottom. A top view hides it.
@@ -71,17 +73,20 @@ An end mill can push a piece sideways or lift its edge. Once a corner lifts, air
 ## How do you check the hold before cutting?
 
 1. Clear chips and raised MDF fibres from the wasteboard. Wipe the underside of the material too. A single chip can prop up a corner of a small part.
+
+    Look for old cut lines as well. If the last job cut too deeply, the next sheet can bridge a groove. Where that groove extends past the edge of the new sheet or a cutout, it gives outside air a path underneath the part. Move the part onto an unscarred area, or resurface the wasteboard if there’s enough thickness left. Replace it if the grooves are too deep to skim away.
+
 2. Lay the material flat. Open the gate valve if the sheet covers the back half of the table. For work confined to the front half, close the gate valve to isolate the unused back half.
 
     > **PHOTO PLACEHOLDER 5 — Gate valve open and closed**
-    > With the machine idle, take two frames from the same angle under the table as Jay shows each gate valve position. Include the valve mounting bracket and part of the BACK PIPE ASSEMBLY so readers can locate the handle. For the page, place the open position on the left and the closed position on the right.
+    > With the machine idle, take two frames from the same angle under the table as Jay shows each gate valve position. Include the valve mounting bracket and part of the rear assembly so readers can locate the handle. For the page, place the open position on the left and the closed position on the right.
 
     <!-- ![Two views of the gate valve, showing its handle in the open and closed positions.](/_images/_addons/addons_am/vactable/addons_vactable-guidelines-rear-gate-positions.jpg){.aligncenter .size-wide} -->
 
 3. Start the pump. On the Black Box Hurricane vacuum pump, start **Primary** first. If you need more suction, turn on **Secondary** while Primary is running.
 
     > **PHOTO PLACEHOLDER 6 — Finding the pump switches**
-    > Shoot the front of the pump square-on. Have Jay point just below Primary, keeping both switch labels readable. Check for glare on the panel before moving on.
+    > Ritesh: Shoot the front of the pump square-on for both guides. Have Jay point just below Primary, keeping both switch labels readable. Check for glare on the panel before moving on.
 
     <!-- ![The Black Box Hurricane control panel with the Primary and Secondary switch labels visible.](/_images/_addons/addons_am/vactable/addons_vactable-guidelines-pump-switches.jpg){.aligncenter .size-medium} -->
 
@@ -100,7 +105,7 @@ Use MDF for both layers of the table. It stays relatively flat, and air can pass
 
 | Board | How to prepare it | When it wears |
 |---|---|---|
-| **Vacuum grid board (plenum)** — the lower, grooved ¾″ sheet | Seal the underside with thin melamine-coated hardboard or a brushed-on mix of equal parts wood glue and water. Sealing its outside edges is optional. | This board normally stays in place. |
+| **Vacuum grid board (plenum)** — the lower, grooved ¾″ sheet | Fit ⅛″ painted hardboard beneath it. If the hardboard is unavailable, brush equal parts wood glue and water onto the bottom and all four edges of the grid board. Let it dry fully before carving the grid. | This board normally stays in place. |
 | **Wasteboard (bleeder board)** — the plain MDF sheet your project rests on | Skim both faces to remove the dense outer skin. Leave the faces bare so air can pass through. | Clear chips and raised fibres after each job. Replace the sheet when grooves and damage let enough air leak through that your usual work no longer holds securely. Surface both faces of the replacement. |
 
 > **PHOTO PLACEHOLDER 8 — Which board gets replaced?**
