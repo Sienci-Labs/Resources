@@ -168,4 +168,4 @@ iii. Press **Zero** OR press **X0**, **Y0** and **Z0** individually
 
 If you run into alarms related to **soft or hard limits,** first make sure you have [homed your machine](https://resources.sienci.com/view/am-mk2-first-movements/#gsender-1-5-0-and-above). Then try to run the surfacing job again.
 
-If you still are seeing alarms please see this [troubleshooting page.](https://resources.sienci.com/view/am-troubleshooting-homing-and-machine-limits/#alarm-2-machine-travel-exceeded-during-a-job)
+If you still are seeing alarms please see this [troubleshooting page.](https://sienci.zendesk.com/hc/en-us/articles/41566952133524-Alarm-1-Alarm-2)

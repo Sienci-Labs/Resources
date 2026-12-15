@@ -24,12 +24,12 @@ Using the ATC makes the process of carving with multiple tools seamless, but doe
 
 As mentioned in the Welcome article for the AltMill, if this is your first CNC, be sure to review these guiding resources — **skipping them may limit your success and make your experience more difficult**. Be sure to watch the video and read the articles; they work hand-in-hand.
 
-- **Software Basics** – [Video Link](https://youtu.be/m6ymuF8soTU?si=pcY3RppdkjI7313h), [Article Link](https://resources.sienci.com/view/am-software-explained/)
+- **Software Basics** – [Video Link](https://youtu.be/m6ymuF8soTU?si=pcY3RppdkjI7313h), [Article Link](https://resources.sienci.com/view/cnc-software-explained/)
 - **First Movements with your AltMill** – [Video Link](https://youtu.be/w9mRrniH6S8?si=e715sXzqgxDSTGgs), [Article Link](https://resources.sienci.com/view/am-mk2-first-movements/)
 - **Machine Coordinates and Setting Zero** – [Article Link](https://resources.sienci.com/view/cnc-machine-coordinates/)
 - **Surfacing your AltMill** – [Video Link](https://youtu.be/w9mRrniH6S8?si=p8ifO1Z10ua5skNB&t=738), [Article Link](https://resources.sienci.com/view/am-mk2-wasteboard/)
 - **Using the AutoZero Touchplate** – [Video Link](https://youtu.be/I1EhAPNXdzQ?si=y3puAipQ_AdHTpVM), [Article Link](https://resources.sienci.com/view/am-autozero-touch-plate/)
-- **Common Alarms and Errors (you will get these)** – [Article Link](https://resources.sienci.com/view/am-troubleshooting-homing-and-machine-limits/)
+- **Common Alarms and Errors (you will get these)** – [Article Link](https://sienci.zendesk.com/hc/en-us/sections/38747384950292-Alarms-and-Errors)
 
 ## Quick Links
 

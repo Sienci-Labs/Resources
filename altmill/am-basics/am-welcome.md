@@ -22,18 +22,18 @@ These resources are designed to help you understand your AltMill CNC machine, so
 
 For complete beginners, the AltMill requires a steep learning curve, due to its use of sensors, closed loop steppers, and a spindle, which add additional complexity to the CNC-ing workflow. That's why we typically recommend beginners to start familiarizing themselves with [fundamental CNC concepts](https://resources.sienci.com/view/cnc-welcome/) before their first cut on the machine. We have written an [entire knowledge base of articles](https://resources.sienci.com/view/cnc-welcome/) to prepare you for this new CNC journey.
 
-When you first start out, you will **most likely encounter issues**, whether that be [alarms showing up](https://resources.sienci.com/view/am-troubleshooting-homing-and-machine-limits/#alarm-10-during-homing), or the [spindle not spinning](https://resources.sienci.com/view/am-troubleshooting-spindle/). Just know that understanding and learning CNC is a continuous process, and that it will take some time to understand its quirks and what is normal machine behaviour.
+When you first start out, you will **most likely encounter issues**, whether that be [alarms showing up](https://sienci.zendesk.com/hc/en-us/articles/41820507396116-AltMill-X-and-Z-Limit-Switch-Adjustment), or the [spindle not spinning](https://sienci.zendesk.com/hc/en-us/articles/42412702049044-Spindle-not-Rotating-or-Spinning). Just know that understanding and learning CNC is a continuous process, and that it will take some time to understand its quirks and what is normal machine behaviour.
 
 ### New to CNCs?
 
 If this is your first CNC, be sure to review these guiding resources — **skipping them may limit your success and make your experience more difficult**. Be sure to watch the video and to read the articles; they work hand-in-hand.
 
-- Software Basics - [Video Link](https://youtu.be/m6ymuF8soTU?si=pcY3RppdkjI7313h), [Article Link](https://resources.sienci.com/view/am-software-explained/)
+- Software Basics - [Video Link](https://youtu.be/m6ymuF8soTU?si=pcY3RppdkjI7313h), [Article Link](https://resources.sienci.com/view/cnc-software-explained/)
 - First Movements with your AltMill - [Video Link](https://youtu.be/w9mRrniH6S8?si=e715sXzqgxDSTGgs), [Article Link](https://resources.sienci.com/view/am-mk2-first-movements/)
 - Machine Coordinates and Setting Zero - [Article Link](https://resources.sienci.com/view/cnc-machine-coordinates/)
 - Surfacing your AltMill 🟫 - [Video Link](https://youtu.be/w9mRrniH6S8?si=p8ifO1Z10ua5skNB&t=738), [Article Link](https://resources.sienci.com/view/am-mk2-wasteboard/)
 - Using the AutoZero Touchplate - [Video Link](https://youtu.be/I1EhAPNXdzQ?si=y3puAipQ_AdHTpVM), [Article Link](https://resources.sienci.com/view/am-autozero-touch-plate/)
-- Common Alarms and Errors (you will get these) - [Article Link](https://resources.sienci.com/view/am-troubleshooting-homing-and-machine-limits/)
+- Common Alarms and Errors (you will get these) - [Article Link](https://sienci.zendesk.com/hc/en-us/sections/38747384950292-Alarms-and-Errors)
 
 Key things to understand about using a CNC.
 
@@ -47,7 +47,7 @@ We have compiled these helpful pages for you to refer to, please bookmark them f
 - Find the [packing list](https://resources.sienci.com/view/am-mk2-unboxing/) and check for missing parts 📋
 - Start [assembling](https://resources.sienci.com/view/am-mk2-best-practices/) your machine 🛠
 - Complete your [first carve](https://resources.sienci.com/view/am-mk2-final-checks/) 🥇
-- Look for [solutions](https://resources.sienci.com/view/am-troubleshooting-machine-control/) when things go wrong 🤔
+- Look for [solutions](https://sienci.zendesk.com/hc/en-us) when things go wrong 🤔
 
 ![AltMill group photo with a computer](/_images/_am/_basics/am_basics_welcome-group-photo.jpg){.aligncenter .size-medium}
 

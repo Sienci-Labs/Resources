@@ -81,8 +81,8 @@ If all seems to be functioning properly, we will now test the homing functionali
 
 Click the ‘Home’ button, this will cause the machine to move:
 
-1. Upwards, stopping at the upper Z limit. <span style="color: #ff0000;"><strong>Note:</strong> If you see an Alarm 10 after the Z-axis moves to the top, you will need to adjust the sensor. Follow the instructions <a href="https://resources.sienci.com/view/am-troubleshooting-homing-and-machine-limits/#alarm-10-during-homing" rel="noopener" target="_blank">here.</a> </span>
-2. Diagonally to the back left corner of the machine, stopping at the X and Y limits. <span style="color: #ff0000;"><strong>Note:</strong> If you see an Alarm 15 after the Y-axis moves, please follow the instructions <a href="https://resources.sienci.com/view/am-troubleshooting-homing-and-machine-limits/#alarm-15-during-y-axis-or-xyz-homing" rel="noopener" target="_blank">here. </a></span>
+1. Upwards, stopping at the upper Z limit. <span style="color: #ff0000;"><strong>Note:</strong> If you see an Alarm 10 after the Z-axis moves to the top, you will need to adjust the sensor. Follow the instructions <a href="https://sienci.zendesk.com/hc/en-us/articles/41820507396116-AltMill-X-and-Z-Limit-Switch-Adjustment" rel="noopener" target="_blank">here.</a> </span>
+2. Diagonally to the back left corner of the machine, stopping at the X and Y limits. <span style="color: #ff0000;"><strong>Note:</strong> If you see an Alarm 15 after the Y-axis moves, please follow the instructions <a href="https://sienci.zendesk.com/hc/en-us/articles/52202595650068-Alarm-15" rel="noopener" target="_blank">here. </a></span>
 
 ![](/_images/_am/_assembly/am_assembly_gs-us-dro-homingbtn.jpg)
 
@@ -134,7 +134,7 @@ It’s now time to try moving each of the axes on the machine using the X, Y, Z 
 
 <p style="text-align: center;"><em>Jog the machine using controls after alarm is removed</em></p>
 
-If all seems to be functioning properly, we’ll next try out the homing functionality for each axis. Click the small ‘Z’ button below the ‘Home’ button in the top right corner of the screen to run the homing cycle for the Z-axis. You should see the spindle move upwards until it self-locates at its uppermost position. <span style="color: #ff0000;"><strong>Note:</strong> If you see an Alarm 10 after the Z-axis moves to the top, you will need to adjust the sensor. Follow the instructions <a href="https://resources.sienci.com/view/am-troubleshooting-homing-and-machine-limits/#alarm-10-during-homing" rel="noopener" target="_blank">here.</a> </span><span style="color: #ff0000;"> </span>
+If all seems to be functioning properly, we’ll next try out the homing functionality for each axis. Click the small ‘Z’ button below the ‘Home’ button in the top right corner of the screen to run the homing cycle for the Z-axis. You should see the spindle move upwards until it self-locates at its uppermost position. <span style="color: #ff0000;"><strong>Note:</strong> If you see an Alarm 10 after the Z-axis moves to the top, you will need to adjust the sensor. Follow the instructions <a href="https://sienci.zendesk.com/hc/en-us/articles/41820507396116-AltMill-X-and-Z-Limit-Switch-Adjustment" rel="noopener" target="_blank">here.</a> </span><span style="color: #ff0000;"> </span>
 
 ![](/_images/_am/_assembly/am_assembly_fm05-z-homing-e1718986978178-850x475.jpg)
 
@@ -142,7 +142,7 @@ If all seems to be functioning properly, we’ll next try out the homing functio
 
 Next, click the ‘X’ homing button to try homing the X-axis. This should move the spindle all the way to the left, then self-locate.
 
-Lastly, click the ‘Y’ homing button to try homing the Y-axis. The spindle should move backwards to the rear of the machine, then self-locate here. <span style="color: #ff0000;"><strong>Note:</strong> If you see an Alarm 15 after the Y-axis moves, please follow the instructions <a href="https://resources.sienci.com/view/am-troubleshooting-homing-and-machine-limits/#alarm-15-during-y-axis-or-xyz-homing" rel="noopener" target="_blank">here. </a></span>
+Lastly, click the ‘Y’ homing button to try homing the Y-axis. The spindle should move backwards to the rear of the machine, then self-locate here. <span style="color: #ff0000;"><strong>Note:</strong> If you see an Alarm 15 after the Y-axis moves, please follow the instructions <a href="https://sienci.zendesk.com/hc/en-us/articles/52202595650068-Alarm-15" rel="noopener" target="_blank">here. </a></span>
 
 If you see an error occur, it could be because the left and right Y-axis inductive sensors or motor cables were plugged in incorrectly. Double check to make sure the left motor and sensor cables are connected to the ‘Y1’ plugs, and the right motor and sensor cables are connected to the ‘Y2’ plugs.
 

@@ -80,7 +80,7 @@ We’re sure you’re itching to start cutting! Before you begin making chips fl
 - Machine is able to successfully home without alarms or errors
   - Jog the machine **away** from the X, Y and Z sensors
   - Then press “Home”
-  - If you encounter alarms or errors see this [troubleshooting page](https://resources.sienci.com/view/am-troubleshooting-homing-and-machine-limits/)
+  - If you encounter alarms or errors see this [troubleshooting page](https://sienci.zendesk.com/hc/en-us/sections/38747384950292-Alarms-and-Errors)
 
 ![](/_images/_am/_assembly/am_assembly_homing-gif.jpg)
 

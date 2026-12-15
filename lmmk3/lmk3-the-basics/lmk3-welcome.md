@@ -18,7 +18,7 @@ Hello and welcome to your **LongMill MK3 Resources!**
 
 These resources are designed to help you understand your LongMill MK3 CNC machine, so you can get started seamlessly. We update these pages regularly to provide you with the most up-to-date information about your machine.
 
-Find recommendations on [how to prepare](https://resources.sienci.com/view/prep-for-your-mk3/) for your CNC journey, step-by-step [assembly instructions](https://resources.sienci.com/view/lmk3-unboxing/), [open source](https://resources.sienci.com/view/lmk3-open-source/) CAD files, and more!
+Find recommendations on [how to prepare](https://resources.sienci.com/view/lmk3-prep-for-your-mk3/) for your CNC journey, step-by-step [assembly instructions](https://resources.sienci.com/view/lmk3-unboxing/), [open source](https://resources.sienci.com/view/lmk3-open-source/) CAD files, and more!
 
 ![](/_images/_lmmk3/_the-basics/lmk3_welcome-machinecutting.jpg){.aligncenter .size-medium}
 
