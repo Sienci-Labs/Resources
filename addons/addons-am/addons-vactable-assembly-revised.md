@@ -117,21 +117,21 @@ Keep the pump unplugged while you assemble the pipes and filter. Before connecti
 
 1. With the CNC powered off, remove the existing wasteboard and MDF table surface to expose the metal crossbeams.
 
-2. Fit the two corner guides to the frame as shown. Use the markings on the guides to orient them for the left and right sides. Each guide gives a corner of the MDF an edge to rest against.
+1. Mark two extra mounting holes on each crossbeam that supports the board, except the crossbeam at the very back. Measure **2¼″ in from the left edge of the board** for one hole and **2¼″ in from the right edge** for the other. Mark the same mounting face as the existing screw holes. Check the planned screw locations against the grid and its four inlet holes. Move the sheets out of the way and drill the marks in the metal with a **3/16″ bit**. Clear the metal chips before laying the sheets back against the guides. Check that both sheets are square against the guides before fastening them.
+
+1. Fit the two corner guides to the frame as shown. Use the markings on the guides to orient them for the left and right sides. Each guide gives a corner of the MDF an edge to rest against.
 
     ![Corner guide fitted between the machine rail and a corner of the MDF](/_images/_addons/addons_am/vactable/addons_vactable-mdf-corner-guide-install.jpg){.aligncenter .size-medium}
 
-3. Lay the **⅛″ painted hardboard** on the crossbeams, then slide the **¾″ MDF grid board** over it. Line up the edges of the two sheets and slide them against both corner guides.
+1. Lay the **⅛″ painted hardboard** on the crossbeams, then slide the **¾″ MDF grid board** over it. Line up the edges of the two sheets and slide them against both corner guides.
 
     ![MDF grid board sliding onto the frame over the painted hardboard](/_images/_addons/addons_am/vactable/addons_vactable-mdf-sheet-install.jpg){.aligncenter .size-medium}
 
     ![Top view of both corners of the grid board seated against the guides](/_images/_addons/addons_am/vactable/addons_vactable-mdf-corner-guides-top-view.jpg){.aligncenter .size-medium}
 
-4. Mark two extra mounting holes on each crossbeam that supports the board, except the crossbeam at the very back. Measure **2¼″ in from the left edge of the board** for one hole and **2¼″ in from the right edge** for the other. Mark the same mounting face as the existing screw holes. Check the planned screw locations against the grid and its four inlet holes. Move the sheets out of the way and drill the marks in the metal with a **3/16″ bit**. Clear the metal chips before laying the sheets back against the guides. Check that both sheets are square against the guides before fastening them.
+1. From underneath, use the crossbeam holes to guide a **wood pilot bit sized for the #8 screws**. Mark the bit with tape for a pilot **¾″ deep**, measured from the underside of the hardboard into the two sheets together. If you reference the tape against the underside of the crossbeam, include the distance from that face to the underside of the hardboard when marking the bit. If you’re using the [glue-sealed MDF](#sealing-the-grid-board) alone, shorten the pilot to suit the screw so it stops inside the MDF.
 
-5. From underneath, use the crossbeam holes to guide a **wood pilot bit sized for the #8 screws**. Mark the bit with tape for a pilot **¾″ deep**, measured from the underside of the hardboard into the two sheets together. If you reference the tape against the underside of the crossbeam, include the distance from that face to the underside of the hardboard when marking the bit. If you’re using the [glue-sealed MDF](#sealing-the-grid-board) alone, shorten the pilot to suit the screw so it stops inside the MDF.
-
-6. Have a helper press the sheets flat from above, clear of the drill, or use stable weights. Start at the middle of the table and work outward. At each hole, **drill one pilot, then drive one #8 × ½″ wood screw** from below before moving to the next hole. Work from the centre of each crossbeam toward its ends so the sheets pull down flat. Use all seven holes in each modified crossbeam and the existing holes wherever the board rests at the back. Remove the weights when the boards are secure.
+1. Have a helper press the sheets flat from above, clear of the drill, or use stable weights. Start at the middle of the table and work outward. At each hole, **drill one pilot, then drive one #8 × ½″ wood screw** from below before moving to the next hole. Work from the centre of each crossbeam toward its ends so the sheets pull down flat. Use all seven holes in each modified crossbeam and the existing holes wherever the board rests at the back. Remove the weights when the boards are secure.
 
 ## 2. Cut the grid
 
