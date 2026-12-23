@@ -72,6 +72,10 @@ To help out, here are the most popular CAM programs and their LongMill/AltMill-c
 <td>Inventor CAM</td>
 <td>grbl (mm)</td>
 </tr>
+<tr>
+<td><a href="https://vibecnc.com/machines/longmill/" target="_blank" rel="noopener">VibeCNC</a></td>
+<td>Sienci LongMill / AltMill (mm) or grblHAL ATC Arcs (mm)</td>
+</tr>
 </tbody>
 </table>
 [/su_table]

@@ -70,6 +70,10 @@ To help out, we've put together a simple table which shows popular CAM programs 
 <td>Inventor CAM</td>
 <td>grbl (mm)</td>
 </tr>
+<tr>
+<td><a href="https://vibecnc.com/machines/longmill/" target="_blank" rel="noopener">VibeCNC</a></td>
+<td>Sienci LongMill / AltMill (mm) or grbl (mm)</td>
+</tr>
 </tbody>
 </table>
 [/su_table]
